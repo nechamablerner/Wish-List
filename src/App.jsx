@@ -16,6 +16,7 @@ function App() {
       <List item={wishList}/>
     </div>
   );
+  
 }
 
 export default App
