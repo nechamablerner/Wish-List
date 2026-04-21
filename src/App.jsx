@@ -5,8 +5,11 @@ import{List} from './List';
 function App() {
   const wishList = [
     {id: 1, value: "Speaker"},
-    {id: 2, value: "Key board"},
-    {id: 3, value: "Car"}
+    {id: 2, value: "Keyboard"},
+    {id: 3, value: "Car"},
+    {id: 4, value: "Headphones"},
+    {id: 5, value: "Monitor"},
+
   ];
   return (
     <div> 
@@ -16,7 +19,7 @@ function App() {
       <List item={wishList}/>
     </div>
   );
-  
+
 }
 
 export default App

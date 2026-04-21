@@ -1,6 +1,47 @@
 .website-header{
   background-color: #22046e;
-  height: 50px;
+  height: 80px;
   color:#ffffff;
   width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.website-header h2 {
+  font-size: 42px;
+  color: #ffffff; 
+  text-align: center;         
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 20px;
+}
+
+li{
+  margin: 0;
+  background-color: #c9c9c9;
+  border:2px solid #000000;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  padding: 20px;
+
+  display: flex;
+  flex-direction: row;    
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+li h6 {
+  margin: 0;  
+  font-size: 36px;          
+  line-height: 1; 
+}
+
+li p {
+  margin: 0;
+  font-size: 36px;
+  line-height: 1;
 }
